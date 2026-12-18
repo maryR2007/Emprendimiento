@@ -1,0 +1,179 @@
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f3eb;
+    color: #493526;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    background-color: #75523c;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.encabezado h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* CONTENEDOR */
+
+.contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* BIENVENIDA */
+
+.bienvenida {
+    background-color: #eadbc8;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.bienvenida h2 {
+    margin-bottom: 10px;
+    color: #65452f;
+}
+
+/* TARJETAS */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: #fffdf9;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2d1bd;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #75523c;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* BOTONES */
+
+button {
+    background-color: #8b6348;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #60412e;
+}
+
+/* RESULTADO */
+
+.resultado {
+    margin-top: 35px;
+    background-color: #fffdf9;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2d1bd;
+    min-height: 120px;
+}
+
+.resultado h2 {
+    margin-bottom: 10px;
+    color: #75523c;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #75523c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+
+@media (max-width: 600px) {
+
+    .encabezado h1 {
+        font-size: 23px;
+    }
+
+    .contenedor {
+        width: 94%;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =================================
+   ESPACIADO ENTRE LOS APARTADOS
+   ================================= */
+
+.seccion {
+    margin-bottom: 35px;
+    padding-bottom: 20px;
+}
+
+/* Títulos de cada apartado */
+.seccion h2 {
+    margin-top: 28px;
+    margin-bottom: 16px;
+}
+
+/* Formularios */
+.seccion form {
+    margin-top: 12px;
+    margin-bottom: 22px;
+}
+
+/* Tablas */
+.seccion table {
+    margin-top: 15px;
+    margin-bottom: 25px;
+    border-spacing: 0 7px;
+}
+
+/* Espacio entre las filas */
+.seccion table td,
+.seccion table th {
+    padding: 9px 10px;
+}
+
+/* Textos y resultados */
+.seccion p {
+    margin-top: 10px;
+    margin-bottom: 12px;
+}
